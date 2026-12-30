@@ -47,3 +47,7 @@ Code and comments are in Turkish. I wrote the code together with Claude Code.
 ## Credits
 
 Voices are generated with [Pocket TTS](https://huggingface.co/kyutai/pocket-tts-without-voice-cloning) by Kyutai (CC BY 4.0), using two speakers from the VCTK corpus (CC BY 4.0). The clips were trimmed and leveled. Sound effects are synthesized in code.
+
+## License
+
+The code is released under the [MIT License](LICENSE). The voice clips in `res/raw/s_*.ogg` are covered by the CC BY 4.0 credits above.
