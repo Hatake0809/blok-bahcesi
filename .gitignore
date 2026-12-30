@@ -1,0 +1,10 @@
+local.properties
+.gradle/
+build/
+cikti/
+__pycache__/
+*.jks
+*.keystore
+# Bu bilgisayara özel derleme betiði
+derle.ps1
+YEREL.md
